@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[SAP Fiori (SAP Design System)](https://sap.com)**  
-
-  Enterprise user experience and design system standardizing role-based, responsive, and accessible UI patterns across SAP S/4HANA, SAP BTP, and enterprise mobile apps.
-
-
-
-- **[Figma (Figma Design, Dev Mode & FigJam)](https://figma.com)**  
-
-  Industry-leading cloud-based collaborative interface design, prototyping, variable/token management, and developer handoff platform powering modern product teams.
-
-
-
-- **[Zeroheight](https://zeroheight.com)**  
-
-  Dedicated design system documentation platform syncing directly with Figma, Storybook, and Git repositories to publish living styleguides, usage rules, and token references.
-
-
-
-- **[Supernova](https://supernova.io)**  
-
-  End-to-end design system management platform automating design token ingestion from Figma, multi-platform code generation, and living documentation portals.
-
-
-
-- **[Chromatic (by Storybook Maintainers)](https://chromatic.com)**  
-
-  Cloud visual regression testing, UI review, and hosted Storybook publishing service catching pixel-level CSS/component regressions on every pull request.
-
-
-
-- **[Knapsack](https://knapsack.cloud)**  
-
-  Enterprise design system workspace uniting live coded components, Figma designs, design tokens, and governance documentation in a collaborative cloud hub.
-
-
-
-- **[UXPin (UXPin Merge)](https://uxpin.com)**  
-
-  Interactive prototyping and design-engineering platform enabling designers to build prototypes using real production React/Storybook components synced from Git.
-
-
-
-- **[Abstract](https://abstract.com)**  
-
-  Version control, branching, merging, and design review workflow platform built specifically for managing large-scale Sketch and Adobe XD design systems.
-
-
-
-- **[Zeplin](https://zeplin.io)**  
-
-  Collaborative design handoff and workspace platform organizing finalized screens, user flows, styleguides, and multi-platform specs for engineering teams.
-
-
-
-- **[Sketch](https://sketch.com)**  
-
-  Native macOS vector UI/UX design toolkit renowned for reusable Symbols, shared libraries, real-time collaboration, and an extensive plugin ecosystem.
+| Product | Description | Starting Paid Price | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- |
+| **[SAP Fiori (SAP Design System)](https://sap.com)** | Enterprise user experience and design system standardizing role-based, responsive, and accessible UI patterns across SAP S/4HANA, SAP BTP, and enterprise mobile apps. | Included with underlying SAP S/4HANA / SAP BTP license (SAP BTP PAYG/CPEA metered) | **90-day free trial** on SAP BTP (non-commercial; 30-day guided trial for SAP Build Basic; Free Tier service plans available on PAYG with monthly usage caps) |
+| **[Figma (Figma Design, Dev Mode & FigJam)](https://figma.com)** | Industry-leading cloud-based collaborative interface design, prototyping, variable/token management, and developer handoff platform powering modern product teams. | **$16/seat/mo** (Professional, billed annually; $20/mo monthly) | **Free forever (Starter):** 1 team, 1 project, max 3 Figma Design/FigJam/Slides files, unlimited personal Drafts, 30-day version history, 150 AI credits/day (500/mo max), no Dev Mode or team libraries |
+| **[Zeroheight](https://zeroheight.com)** | Dedicated design system documentation platform syncing directly with Figma, Storybook, and Git repositories to publish living styleguides, usage rules, and token references. | **$49/editor/mo** (Starter, billed annually; $59/mo monthly) | **Free forever:** 1 editor, 1 styleguide, 1 token set, 500 MCP server calls/mo; Starter includes a **14-day free trial** |
+| **[Supernova](https://supernova.io)** | End-to-end design system management platform automating design token ingestion from Figma, multi-platform code generation, and living documentation portals. | **$35/user/mo** (Pro, billed monthly) | **Free forever:** Up to 5 full seats, 1 design system, 2 AI contexts, 5 MCP consumers, 2,400 automation credits/mo, 1 code automation pipeline |
+| **[Chromatic (by Storybook Maintainers)](https://chromatic.com)** | Cloud visual regression testing, UI review, and hosted Storybook publishing service catching pixel-level CSS/component regressions on every pull request. | **$149/mo** (Starter/Pro, 35,000+ snapshots & multi-browser) | **Free forever:** 5,000 billed snapshots/mo (pauses at limit), unlimited users/projects, Chrome only (unlimited snapshots for qualifying open-source projects) |
+| **[Knapsack](https://knapsack.cloud)** | Enterprise design system workspace uniting live coded components, Figma designs, design tokens, and governance documentation in a collaborative cloud hub. | **$50,000+/yr** (Enterprise Basic, min 5 paid seats, annual contract) | **No self-serve free trial**; offers live technical demos, public demo workspaces, and customized team workshops |
+| **[UXPin (UXPin Merge)](https://uxpin.com)** | Interactive prototyping and design-engineering platform enabling designers to build prototypes using real production React/Storybook components synced from Git. | **$29/seat/mo** (Core, billed annually; $49/mo monthly) | **Free forever:** Max 2 active prototypes, 50 AI credits/mo, basic built-in component subset; paid plans include a **14-day free trial** (no credit card required) |
+| **[Abstract](https://abstract.com)** | Version control, branching, merging, and design review workflow platform built specifically for managing large-scale Sketch and Adobe XD design systems. | **$9/contributor/mo** (Starter; Business from ~$35/contributor/mo) | **14-day free trial** (full features, data retained 90 days post-trial); unlimited free viewers across all tiers |
+| **[Zeplin](https://zeplin.io)** | Collaborative design handoff and workspace platform organizing finalized screens, user flows, styleguides, and multi-platform specs for engineering teams. | **$15/mo** (Basic, 1 project with unlimited screens/components) | **Free forever:** 1 active project, max 100 screens/project, 1 styleguide (max 100 components), 30-day version history, unlimited viewers |
+| **[Sketch](https://sketch.com)** | Native macOS vector UI/UX design toolkit renowned for reusable Symbols, shared libraries, real-time collaboration, and an extensive plugin ecosystem. | **$12/editor/mo** (Standard, billed annually; or $120 one-time Mac-only license) | **30-day free trial** (no credit card required); no permanent free editor tier (viewers and guests are free and unlimited) |
 
 
 
