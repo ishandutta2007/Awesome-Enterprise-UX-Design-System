@@ -8,6 +8,7 @@
   <a href="https://github.com/ishandutta2007/Awesome-Enterprise-UX-Design-System/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Enterprise-UX-Design-System?style=flat-square&color=gold" alt="GitHub Stars"/></a>
   <a href="https://github.com/ishandutta2007/Awesome-Enterprise-UX-Design-System/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome"/></a>
   <a href="https://github.com/ishandutta2007/Awesome-Enterprise-UX-Design-System/commits/main"><img src="https://img.shields.io/github/last-commit/ishandutta2007/Awesome-Enterprise-UX-Design-System?style=flat-square&color=blue" alt="Last Commit"/></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
 
 # 🎨 Awesome Enterprise UX & Design Systems
@@ -149,6 +150,18 @@ Sorted by GitHub star count (descending):
 1. Fork this repository.
 2. Add or update an entry in the appropriate section (maintaining the sort order: descending by company size for SaaS, descending by GitHub stars for Open-Source).
 3. Submit a Pull Request with a brief factual description and official link.
+
+## ☕ Support
+
+Thank you for exploring **Awesome Enterprise UX & Design Systems**! If you found this curated directory helpful, please consider:
+- ⭐ **Starring** this repository to help others discover it
+- 🍴 **Forking** and contributing new tools or updates
+- 📢 **Sharing** it with your design systems and frontend engineering teams
+- ☕ **[Buying me a coffee via GitHub Sponsors](https://github.com/sponsors/ishandutta2007)**
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Enterprise-UX-Design-System&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Enterprise-UX-Design-System&type=date&legend=top-left)
 
 ## ⚠️ Disclaimer
 
