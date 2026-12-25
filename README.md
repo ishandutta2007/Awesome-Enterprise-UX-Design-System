@@ -60,7 +60,7 @@ The broader **UI/UX design market** is estimated at **~$13.06 billion in 2026** 
 
 ## 🚀 Open-Source GitHub Projects
 
-Sorted by GitHub Stars_Count (descending):
+Sorted by GitHub_Stars_Count (descending):
 
 - **[Excalidraw (`excalidraw/excalidraw`)](https://github.com/excalidraw/excalidraw)** [![GitHub_Stars](https://img.shields.io/github/stars/excalidraw/excalidraw?style=social&color=white)](https://github.com/excalidraw/excalidraw/stargazers)  
   Leading open-source infinite-canvas whiteboarding and wireframing engine (FigJam alternative) with real-time multiplayer collaboration and embeddable React SDK.
@@ -165,7 +165,7 @@ Thank you for exploring **Awesome Enterprise UX & Design Systems**! If you found
 
 ## ⚠️ Disclaimer
 
-This curated list is provided for informational and research purposes. Pricing, free tier limits, valuations, and GitHub Stars_Counts are subject to change—always verify current details on the respective official websites.
+This curated list is provided for informational and research purposes. Pricing, free tier limits, valuations, and GitHub_Stars_Counts are subject to change—always verify current details on the respective official websites.
 
 ## ⭐ Star History
 
